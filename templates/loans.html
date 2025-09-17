@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Loans</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h2>Loan Details</h2>
+    </header>
+    <table>
+        <tr>
+            <th>Loan No</th>
+            <th>Branch ID</th>
+            <th>Loan Amount</th>
+            <th>Interest Rate</th>
+        </tr>
+        {% for l in loans %}
+        <tr>
+            <td>{{ l[0] }}</td>
+            <td>{{ l[1] }}</td>
+            <td>{{ l[2] }}</td>
+            <td>{{ l[3] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <div class="back-btn">
+        <a href="/dashboard" class="button">Back to Dashboard</a>
+    </div>
+</body>
+</html>
